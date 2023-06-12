@@ -85,7 +85,7 @@ U [primeri_koda](https://github.com/vaš-nalog/StairLighting/wiki/primeri_koda) 
 
 ## FAQ
 
-Posetite [FAQ](https://github.com/vaš-nalog/StairLighting/wiki/FAQ) stranicu da biste pronašli odgovore na često postavljana pitanja o biblioteci.
+Posetite [FAQ](https://github.com/rasho/OsvetljenjeStepenista/wiki/FAQ) stranicu da biste pronašli odgovore na često postavljana pitanja o biblioteci.
 
 ## Podrška
 
