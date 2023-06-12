@@ -81,7 +81,7 @@ Zamijenite `vremeKasnjenja` sa željenim vremenom kašnjenja između promene sta
 
 ## Primeri koda
 
-U [primeri_koda](https://github.com/vaš-nalog/StairLighting/wiki/primeri_koda) direktorijumu možete pronaći nekoliko primera koda koji demonstriraju različite načine upotrebe biblioteke.
+U [primeri_koda](https://github.com/rasho/OsvetljenjeStepenista/wiki/Primeri-koda) direktorijumu možete pronaći nekoliko primera koda koji demonstriraju različite načine upotrebe biblioteke.
 
 ## FAQ
 
