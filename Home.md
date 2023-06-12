@@ -93,7 +93,4 @@ Ako imate bilo kakva pitanja, problema ili predloge, slobodno otvorite novu temu
 
 ---
 
-Autor: Vaše ime
-```
-
-Ovaj primer obuhvata osnovne sekcije koje možete dodati na Wiki stranicu. Možete dodati dodatne sekcije ili informacije koje smatrate korisnim za vaš projekat. Takođe, nemojte zaboraviti da prilagodite linkove i informacije prema stvarnom repozitorijumu i vašem GitHub nalogu.
+Autor: Radenko Bogdanovic
